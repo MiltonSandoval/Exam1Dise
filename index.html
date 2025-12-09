@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Combinado</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">MiProyecto</div>
+        <ul class="nav-links">
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Proyectos</a></li>
+            <li><a href="#">Acerca de</a></li>
+            <li><a href="#">Contacto</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="page-header">
+            <h1>Nuestros Proyectos</h1>
+            <p>Una colección de nuestros trabajos más recientes.</p>
+        </header>
+
+        <div class="cards-grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=400&h=300&fit=crop" alt="Proyecto 1">
+                <div class="card-content">
+                    <h3>Proyecto Web</h3>
+                    <p>Descripción breve de este increíble proyecto de desarrollo web.</p>
+                    <button class="btn btn-open">Ver Detalles</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&h=300&fit=crop" alt="Proyecto 2">
+                <div class="card-content">
+                    <h3>App Móvil</h3>
+                    <p>Diseño y desarrollo de una aplicación móvil intuitiva y moderna.</p>
+                    <button class="btn btn-open">Ver Detalles</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=300&fit=crop" alt="Proyecto 3">
+                <div class="card-content">
+                    <h3>Diseño Gráfico</h3>
+                    <p>Creación de una identidad de marca cohesiva y atractiva.</p>
+                    <button class="btn btn-open">Ver Detalles</button>
+                </div>
+            </div>
+             <div class="card">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop" alt="Proyecto 4">
+                <div class="card-content">
+                    <h3>Dashboard</h3>
+                    <p>Panel de control de analíticas con visualización de datos en tiempo real.</p>
+                    <button class="btn btn-open">Ver Detalles</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="modal">
+            <button class="btn-close" id="btnClose" aria-label="Cerrar modal">&times;</button>
+            <div class="modal-header">
+                <h2 id="modalTitle">Detalles del Proyecto</h2>
+            </div>
+            <div class="modal-body">
+                <p>Aquí va la descripción detallada del proyecto seleccionado. Este es un contenido de ejemplo que se puede reemplazar dinámicamente.</p>
+                <ul>
+                    <li>Característica 1</li>
+                    <li>Característica 2</li>
+                    <li>Característica 3</li>
+                </ul>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-modal-action" id="btnModalAction">Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
